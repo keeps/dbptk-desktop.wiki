@@ -1,5 +1,3 @@
-# DBPTK Desktop Wiki
-
 In this wiki you can find details on how to install and run the DBPTK Desktop. See the [latest release](https://github.com/keeps/db-visualization-toolkit/releases/latest) to download.
 
 # Minimum system requirements
