@@ -20,7 +20,7 @@ Minimum resources:
 
 
 # Troubleshooting
-Issues on how to solve them.
+Issues and how to solve them.
 
 
 ## Windows
