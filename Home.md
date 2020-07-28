@@ -16,7 +16,7 @@ Minimum resources:
 * Computer and processor: 2.0 GHz
 * Memory: 4 GB RAM
 * Hard disk: 4 GB of available disk space
-* Display: 1600x900 screen resolution
+* Display: 1280x800 screen resolution
 
 
 # Troubleshooting
