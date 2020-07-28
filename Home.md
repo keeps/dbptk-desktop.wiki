@@ -14,8 +14,8 @@ Supported operating systems:
 
 Minimum resources:
 * Computer and processor: 2.0 GHz
-* Memory: 8 GB RAM
-* Hard disk: 4.0 GB of available disk space
+* Memory: 4 GB RAM
+* Hard disk: 4 GB of available disk space
 * Display: 1600x900 screen resolution
 
 
