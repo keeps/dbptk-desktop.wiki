@@ -55,3 +55,24 @@ This warning is expected as the application is not code-signed.
 
 To solve it, see instructions on how to [open a Mac app from an unidentified developer](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac).
 
+## Linux
+Issues when installing on Linux-based operative system.
+
+### Snap install freezes before fully opening
+
+This issue may happen on the 2.5.1 version.
+
+Run in the command line:
+```bash
+# Force shutdown
+killall dbptk-desktop
+
+# Force refresh of application
+snap refresh dbptk-desktop
+
+# Startup application again
+dbptk-desktop
+```
+
+
+
